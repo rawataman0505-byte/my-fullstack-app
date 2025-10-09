@@ -5,7 +5,7 @@ function App() {
 
   useEffect(() => {
     // Call backend API
-    fetch("http://localhost:3001/api/message")
+    fetch("http://13.60.181.186/api/message")
       .then((res) => res.json())
       .then((data) => setMessage(data.message))
       .catch(() => setMessage("Error fetching data"));
